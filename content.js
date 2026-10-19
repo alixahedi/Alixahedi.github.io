@@ -9,7 +9,7 @@ window.siteData = {
   "social": {
     "email": "mailto:Alixahedi@gmail.com",
     "github": "https://github.com/alixahedi",
-    "linkedin": "https://www.linkedin.com/in/alixahedi/",
+    "linkedin": "https://www.linkedin.com/in/alizahedimobini/",
     "telegram": "https://t.me/talixahedi",
     "youtube": "https://youtube.com/@alizahedi",
     "instagram": "https://instagram.com/alixahedi"
