@@ -1,24 +1,17 @@
 {
   "title": "Digital Microscope Camera",
-  "meta": "2024 · Imaging · Embedded",
+  "meta": "2025 · Imaging · Embedded",
   "details": {
-    "description": "Advanced imaging system for microscopes with image processing and automatic detection capabilities for medical and research applications.",
-    "technologies": ["STM32", "Camera Module", "Image Processing", "C++"],
+    "description": "High-resolution digital camera for conventional optical microscopes used in pathology and biomedical imaging. Image sensors and acquisition hardware were evaluated and integrated with an embedded computing platform, optics and supporting imaging software to provide digital visualization of microscopic specimens.",
+    "technologies": ["Image Sensors", "Embedded Computing", "Optics", "Imaging Software", "C/C++"],
     "features": [
-      "High-resolution image capture",
-      "Real-time image processing",
-      "Automatic focus adjustment",
-      "Measurement and annotation tools",
-      "Data logging and analysis"
+      "High-resolution capture for pathology and biomedical imaging",
+      "Image sensor and processing platform evaluation",
+      "Integration of acquisition hardware with embedded computing",
+      "Optical configuration for conventional microscopes",
+      "Digital visualization of microscopic specimens"
     ],
-    "year": "2024",
-    "category": "Medical Devices"
+    "year": "2025",
+    "category": "Medical Imaging"
   }
 }
-
-
-
-
-
-
-

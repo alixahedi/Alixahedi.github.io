@@ -1,24 +1,17 @@
 {
-  "title": "DALI Master Controller",
-  "meta": "2023 · Smart Lighting · Control",
+  "title": "DALI Lighting Controller",
+  "meta": "2022 · Smart Lighting · Building Automation",
   "details": {
-    "description": "Main controller for DALI smart lighting system with comprehensive control and monitoring capabilities.",
-    "technologies": ["DALI Protocol", "Smart Lighting", "Control Systems", "C++"],
+    "description": "Master controller for the Digital Addressable Lighting Interface (DALI). Embedded communication with compatible lighting devices coordinates lighting control and supports integration into smart home and building automation systems.",
+    "technologies": ["DALI Protocol", "Embedded Firmware", "Building Automation", "C/C++"],
     "features": [
-      "DALI protocol implementation",
-      "Centralized lighting control",
-      "Energy monitoring",
-      "Scene management",
-      "Remote control interface"
+      "DALI master controller implementation",
+      "Embedded communication with DALI lighting devices",
+      "Coordinated lighting control",
+      "Smart home and building automation integration",
+      "Reliable firmware for in-service products"
     ],
-    "year": "2023",
+    "year": "2022",
     "category": "Smart Lighting"
   }
 }
-
-
-
-
-
-
-

@@ -4,7 +4,7 @@
 window.siteData = {
   "general": {
     "avatar": "assets/img/avatar.jpg",
-    "brandName": "Ali Zahedi-Mobini"
+    "brandName": "Ali Zahedi Mobini"
   },
   "social": {
     "email": "mailto:Alixahedi@gmail.com",
@@ -16,24 +16,24 @@ window.siteData = {
   },
   "translations": {
     "en": {
-      "pageTitle": "Ali Zahedi-Mobini",
-      "pageDescription": "Electronics & Embedded Systems Engineer.",
-      "brandName": "Ali Zahedi-Mobini",
+      "pageTitle": "Ali Zahedi Mobini",
+      "pageDescription": "Embedded Systems & Electronics Engineer — hardware, firmware, IoT, medical imaging and computer vision.",
+      "brandName": "Ali Zahedi Mobini",
       "navHome": "Home",
       "navProjects": "Projects",
       "navCourses": "Courses",
       "navResume": "Resume",
       "navContact": "Contact",
-      "heroTitle": "Electronics & Embedded Systems Engineer",
-      "heroSubtitle": "IoT • Medical Devices • Computer Vision",
-      "heroDesc": "From firmware and PCB to vision software and UI  I build end‑to‑end, reliable systems. Currently focused on digital pathology tooling and smart imaging hardware.",
+      "heroTitle": "Embedded Systems & Electronics Engineer",
+      "heroSubtitle": "Hardware • Firmware • Medical Imaging • IoT",
+      "heroDesc": "Hardware design, firmware development and application software since 2018 — spanning medical imaging, biomedical instrumentation, IoT and building automation.",
       "aboutTitle": "About",
-      "HomeContent": "Experienced Electronics and Embedded Systems Engineer with a strong background in IoT and medical device development. My work focuses on the design of intelligent embedded and cyber-physical systems, particularly for smart home, smart city, and healthcare applications. I specialize in hardware/software co-design, real-time system integration, and secure communication protocols. Proficient in platforms such as STM32, ESP32, Raspberry Pi, and FPGA, with extensive experience in C/C++, RTOS, and GUI development using LVGL and TouchGFX. I aim to build scalable, intelligent, and adaptive embedded systems for next-generation connected environments.",
+      "HomeContent": "Electronics and embedded systems engineer with experience in hardware design, firmware development and application software since 2018. Background in medical imaging, biomedical instrumentation, IoT and building automation. Skilled in PCB design, microcontroller-based systems, embedded communication, graphical interfaces and computer vision. Alongside product development, research activities include wireless indoor localization, machine learning and computational approaches to biomedical research.",
       "HomeHighlights": {
-        "years": "7+ years",
-        "yearsText": "Embedded & IoT",
+        "years": "8+ years",
+        "yearsText": "Embedded & electronics",
         "projects": "10+",
-        "projectsText": "Production projects",
+        "projectsText": "Selected projects",
         "domains": "3",
         "domainsText": "Research domains"
       },
@@ -50,29 +50,30 @@ window.siteData = {
       "resumeDownload": "Download Resume (PDF)",
       "educationTitle": "Education",
       "experienceTitle": "Work Experience",
+      "publicationsTitle": "Publications & Ongoing Research",
       "resumeDownloadTitle": "Download Resume",
       "contactTitle": "Contact"
     },
     "fa": {
       "pageTitle": "علی زاهدی مبینی",
-      "pageDescription": "مهندس الکترونیک و سیستم‌های تعبیه‌شده با تخصص در اینترنت اشیا، تجهیزات پزشکی و بینایی کامپیوتر",
+      "pageDescription": "مهندس سیستم‌های تعبیه‌شده و الکترونیک — سخت‌افزار، فریم‌ور، اینترنت اشیا، تصویربرداری پزشکی و بینایی کامپیوتر",
       "brandName": "علی زاهدی مبینی",
       "navHome": "خانه",
       "navProjects": "پروژه‌ها",
       "navCourses": "دوره‌ها",
       "navResume": "رزومه",
       "navContact": "تماس",
-      "heroTitle": "مهندس الکترونیک و سیستم‌های تعبیه‌شده",
-      "heroSubtitle": "اینترنت اشیا • تجهیزات پزشکی • بینایی کامپیوتر",
-      "heroDesc": "از فریم‌ور و PCB تا نرم‌افزار بینایی و رابط کاربری، سیستم‌های قابل اعتماد و کامل می‌سازم. در حال حاضر روی ابزارهای پاتولوژی دیجیتال و سخت‌افزار تصویربرداری هوشمند تمرکز دارم.",
+      "heroTitle": "مهندس سیستم‌های تعبیه‌شده و الکترونیک",
+      "heroSubtitle": "سخت‌افزار • فریم‌ور • تصویربرداری پزشکی • اینترنت اشیا",
+      "heroDesc": "از سال ۲۰۱۸ در طراحی سخت‌افزار، توسعه فریم‌ور و نرم‌افزار کاربردی — با تمرکز بر تصویربرداری پزشکی، ابزار دقیق زیست‌پزشکی، اینترنت اشیا و اتوماسیون ساختمان.",
       "aboutTitle": "درباره",
-      "HomeContent": "مهندس الکترونیک و سیستم‌های تعبیه‌شده با تجربه و پیشینه قوی در توسعه اینترنت اشیا و تجهیزات پزشکی. کار من بر طراحی سیستم‌های تعبیه‌شده هوشمند و سایبر-فیزیکی متمرکز است، به ویژه برای کاربردهای خانه هوشمند، شهر هوشمند و مراقبت‌های بهداشتی. من در طراحی مشترک سخت‌افزار/نرم‌افزار، یکپارچه‌سازی سیستم‌های بلادرنگ و پروتکل‌های ارتباطی امن تخصص دارم. در پلتفرم‌هایی مانند STM32، ESP32، Raspberry Pi و FPGA مهارت دارم و تجربه گسترده‌ای در C/C++، RTOS و توسعه GUI با استفاده از LVGL و TouchGFX دارم. هدف من ساخت سیستم‌های تعبیه‌شده مقیاس‌پذیر، هوشمند و سازگار برای محیط‌های متصل نسل بعدی است.",
+      "HomeContent": "مهندس الکترونیک و سیستم‌های تعبیه‌شده با تجربه در طراحی سخت‌افزار، توسعه فریم‌ور و نرم‌افزار کاربردی از سال ۲۰۱۸. پیشینه در تصویربرداری پزشکی، ابزار دقیق زیست‌پزشکی، اینترنت اشیا و اتوماسیون ساختمان. مهارت در طراحی PCB، سیستم‌های مبتنی بر میکروکنترلر، ارتباطات تعبیه‌شده، رابط‌های گرافیکی و بینایی کامپیوتر. در کنار توسعه محصول، فعالیت‌های پژوهشی شامل مکان‌یابی بی‌سیم داخلی، یادگیری ماشین و رویکردهای محاسباتی در پژوهش زیست‌پزشکی است.",
       "HomeHighlights": {
-        "years": "7+ سال",
-        "yearsText": "تعبیه‌شده و IoT",
-        "projects": "10+",
-        "projectsText": "پروژه‌های تولیدی",
-        "domains": "3",
+        "years": "۸+ سال",
+        "yearsText": "تعبیه‌شده و الکترونیک",
+        "projects": "۱۰+",
+        "projectsText": "پروژه‌های منتخب",
+        "domains": "۳",
         "domainsText": "حوزه‌های تحقیقاتی"
       },
       "skillsTitle": "مهارت‌ها",
@@ -88,68 +89,91 @@ window.siteData = {
       "resumeDownload": "دانلود رزومه (PDF)",
       "educationTitle": "تحصیلات",
       "experienceTitle": "سوابق کاری",
+      "publicationsTitle": "مقالات و پژوهش‌های در حال انجام",
       "resumeDownloadTitle": "دانلود رزومه",
       "contactTitle": "تماس"
     }
   },
   "resume": {
-    "pdfUrl": "assets/Resume.pdf",
+    "pdfUrl": "assets/Ali_Zahedi_Mobini_CV.pdf",
     "education": [
       {
-        "school": "Islamic Azad University Science and Research Branch",
+        "school": "Islamic Azad University, Science and Research Branch",
         "location": "Tehran, Iran",
-        "degree": "Master's degree in Digital Electronic Systems",
+        "degree": "M.Sc. in Digital Electronic Systems — Thesis: MicroStitch, Microscopy Image Stitching Software",
         "date": "2021 – 2026"
       },
       {
         "school": "Shamsipour Technical College",
         "location": "Tehran, Iran",
-        "degree": "Bachelor's degree in Electronic Engineering",
+        "degree": "B.Sc. in Electronics Engineering",
         "date": "2018 – 2020"
       },
       {
         "school": "Shahid Rajaee Technical and Engineering College",
-        "location": "Kashan, Isfahan, Iran",
-        "degree": "Associate's degree in Electronic Engineering",
+        "location": "Kashan, Iran",
+        "degree": "Associate Degree in Electronics Engineering",
         "date": "2016 – 2018"
       }
     ],
     "experience": [
       {
-        "company": "Freelance (Part-Time)",
-        "location": "Tehran, Iran",
-        "date": "Jun 2018 – Present",
-        "summary": "Worked on various IoT and biomedical projects, focusing on the development of embedded systems and PCB design."
-      },
-      {
-        "company": "IMATT Group (Part-Time)",
+        "company": "Medical Group — Embedded Systems & Imaging R&D Engineer (Part-time)",
         "location": "Tehran, Iran",
         "date": "Sep 2024 – Present",
-        "summary": "Contributed to developing medical devices for cancer diagnosis and pathology, specializing in imaging and hardware integration."
+        "summary": "Develop digital microscope cameras for pathology and biomedical imaging, integrating camera electronics, embedded computing and image acquisition hardware. Evaluate image sensors, processing platforms and optical configurations; integrate hardware with imaging software and contribute to prototype testing."
       },
       {
-        "company": "Sedna (Full-Time)",
+        "company": "Sedna — Electronics & Firmware Engineer (Full-time)",
         "location": "Tehran, Iran",
         "date": "May 2024 – Aug 2024",
-        "summary": "Improved firmware and PCB designs for existing products and spearheaded the development of new devices."
+        "summary": "Revised firmware and PCB designs for existing products. Led development of new embedded devices from circuit design and firmware implementation through hardware–software integration."
       },
       {
-        "company": "Smart Apex (Full-Time)",
+        "company": "Smart Apex — Embedded Systems Engineer (Full-time)",
         "location": "Kashan, Iran",
         "date": "Nov 2021 – Mar 2023",
-        "summary": "Updated firmware for products deployed to improve performance and reliability, designed and implemented DALI modules for advanced lighting control systems, and developed remote IR modules for smart air conditioners to enable seamless control."
+        "summary": "Maintained and updated firmware for building automation products. Designed and implemented DALI lighting control modules and infrared control modules for air conditioning systems in smart building automation."
       },
       {
-        "company": "FIRA Academy (Part-Time)",
+        "company": "Independent Electronics & Embedded Systems Developer (Freelance, Part-time)",
+        "location": "Tehran, Iran",
+        "date": "Jun 2018 – Present",
+        "summary": "Design electronic circuits and PCBs and develop firmware for IoT and biomedical devices. Build functional prototypes by integrating microcontrollers, sensors, communication interfaces and application software."
+      },
+      {
+        "company": "FIRA Academy — Robotics and Microcontroller Instructor (Part-time)",
         "location": "Tehran, Iran",
         "date": "Jun 2021 – Mar 2022",
-        "summary": "Conducted training sessions on building and programming STM32 microcontrollers, guiding students in assembling simple robotic systems and working with Arduino boards."
+        "summary": "Taught STM32 programming and embedded hardware fundamentals through practical exercises. Guided students in assembling and programming Arduino-based robotic systems."
       },
       {
-        "company": "Digispark.ir (Part-Time)",
+        "company": "Digispark.ir — Technical Content Writer (Part-time)",
         "location": "Tehran, Iran",
         "date": "Jun 2019 – Dec 2022",
-        "summary": "Authored educational content on embedded systems and IoT topics."
+        "summary": "Wrote published technical tutorials on microcontrollers, embedded systems and IoT, with practical examples for learners."
+      }
+    ],
+    "publications": [
+      {
+        "title": "Experimental Evaluation of UWB, Wi-Fi, and BLE Technologies for Indoor Localization: A Comparative Study",
+        "date": "2026",
+        "status": "Manuscript in preparation"
+      },
+      {
+        "title": "Integrative Bioinformatics and Machine Learning Identify Novel Diagnostic MicroRNA Signatures for Gastric Cancer",
+        "date": "2026",
+        "status": "Manuscript submitted"
+      },
+      {
+        "title": "Smoking-associated molecular heterogeneity in lung adenocarcinoma: an integrative multi-omics analysis",
+        "date": "2026",
+        "status": "Accepted for publication"
+      },
+      {
+        "title": "The Translational Gap in Oncology: Advanced Preclinical Models, Emerging Technologies, and the Clinical Translatability Score as a Conceptual Framework for Predicting Clinical Translation",
+        "date": "2026",
+        "status": "Accepted for publication"
       }
     ]
   },
@@ -161,8 +185,8 @@ window.siteData = {
         { "label": "C", "percentage": 90 },
         { "label": "C++", "percentage": 85 },
         { "label": "Python", "percentage": 80 },
-        { "label": "JavaScript", "percentage": 60 },
-        { "label": "Verilog", "percentage": 55 }
+        { "label": "Verilog HDL", "percentage": 55 },
+        { "label": "HTML / CSS / JavaScript", "percentage": 60 }
       ]
     },
     {
@@ -170,9 +194,9 @@ window.siteData = {
       "title": "Platforms",
       "skills": [
         { "label": "STM32", "percentage": 90 },
-        { "label": "ESP32", "percentage": 85 },
+        { "label": "ESP32 / ESP8266", "percentage": 85 },
+        { "label": "AVR / Arduino", "percentage": 75 },
         { "label": "Raspberry Pi", "percentage": 75 },
-        { "label": "AVR", "percentage": 70 },
         { "label": "FPGA", "percentage": 60 }
       ]
     },
@@ -180,29 +204,25 @@ window.siteData = {
       "id": "tools",
       "title": "Tools & Frameworks",
       "skills": [
-        { "label": "Linux", "percentage": 85 },
-        { "label": "Docker", "percentage": 70 },
-        { "label": "Git", "percentage": 85 },
-        { "label": "PCB Design (Altium Designer)", "percentage": 80 },
-        { "label": "3D Design (Solidworks)", "percentage": 30 },
-        { "label": "OpenCV", "percentage": 70 },
-        { "label": "PyQt", "percentage": 65 },
-        { "label": "LVGL", "percentage": 80 },
-        { "label": "TouchGFX", "percentage": 75 }
+        { "label": "PCB & Circuit Design", "percentage": 85 },
+        { "label": "RTOS / Linux", "percentage": 85 },
+        { "label": "LVGL / TouchGFX", "percentage": 80 },
+        { "label": "PyQt5 / PyQt6", "percentage": 70 },
+        { "label": "OpenCV / PyTorch", "percentage": 70 },
+        { "label": "Git / Docker / MATLAB", "percentage": 80 }
       ]
     },
     {
       "id": "protocols",
       "title": "Protocols",
       "skills": [
-        { "label": "UART", "percentage": 90 },
-        { "label": "I2C", "percentage": 85 },
-        { "label": "SPI/QSPI", "percentage": 85 },
-        { "label": "CAN", "percentage": 70 },
-        { "label": "Ethernet", "percentage": 75 },
-        { "label": "MQTT", "percentage": 80 }
+        { "label": "UART / RS-232 / RS-485", "percentage": 90 },
+        { "label": "I2C / SPI / QSPI", "percentage": 85 },
+        { "label": "CAN / DALI / IR", "percentage": 80 },
+        { "label": "Ethernet / PoE / Wi-Fi", "percentage": 80 },
+        { "label": "MQTT / HTTP / Bluetooth", "percentage": 80 },
+        { "label": "AES-128 Firmware Protection", "percentage": 75 }
       ]
     }
   ]
 };
-

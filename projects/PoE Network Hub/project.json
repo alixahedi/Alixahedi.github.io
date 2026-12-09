@@ -1,24 +1,17 @@
 {
-  "title": "PoE Network Hub",
-  "meta": "2023 · Network · Power",
+  "title": "Managed PoE Injector Hub",
+  "meta": "2024 · Network · PoE",
   "details": {
-    "description": "Network hub with Power over Ethernet capability for power supply and network connection in smart building applications.",
-    "technologies": ["PoE", "Network Management", "Power Distribution", "C++"],
+    "description": "Managed Power over Ethernet (PoE) injector hub with real-time power monitoring and configurable power settings. An embedded HTTP server exposes device configuration and monitoring through a network interface for remote management of connected equipment over Ethernet.",
+    "technologies": ["PoE", "Embedded HTTP Server", "Ethernet", "Power Monitoring", "C/C++"],
     "features": [
-      "Power over Ethernet support",
-      "Network switching capabilities",
-      "Power monitoring",
-      "Remote management",
-      "Scalable architecture"
+      "Managed PoE power injection",
+      "Real-time power monitoring",
+      "Configurable power settings",
+      "Embedded HTTP server for remote configuration",
+      "Network-based management of connected equipment"
     ],
-    "year": "2023",
+    "year": "2024",
     "category": "Network Infrastructure"
   }
 }
-
-
-
-
-
-
-

@@ -111,34 +111,13 @@
       </div>
     </div>
 
-    <div class="card card--section resume-block-card resume-dl-card">
-      <div class="resume-dl-panel">
-        <div class="resume-dl-visual" aria-hidden="true">
-          <div class="resume-dl-orbit"></div>
-          <div class="resume-dl-docstack">
-            <div class="resume-dl-doc resume-dl-doc--shadow"></div>
-            <div class="resume-dl-doc resume-dl-doc--main">
-              <span class="resume-dl-doc__fold"></span>
-              <div class="resume-dl-doc__lines">
-                <span></span><span></span><span></span><span></span>
-              </div>
-              <span class="resume-dl-doc__chip">PDF</span>
-            </div>
-          </div>
-        </div>
-        <div class="resume-dl-copy">
-          <h3 id="resumeDownloadTitle" class="resume-dl-title"></h3>
-          <p id="resumeDesc" class="resume-dl-desc"></p>
-          <a id="resumeDownloadBtn" class="resume-dl-btn" href="assets/Resume.pdf" download>
-            <span class="resume-dl-btn__icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 3v10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-                <path d="M7 11l5 5 5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M5 21h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-              </svg>
-            </span>
-            <span class="resume-dl-btn__text" id="resumeDownloadBtnLabel">Download Resume (PDF)</span>
-          </a>
+    <div id="publications" class="card card--section resume-block-card">
+      <header class="section-head section-head--sub">
+        <h3 id="publicationsTitle" class="section-head__title">Publications</h3>
+      </header>
+      <div class="section-body section-body--resume">
+        <div id="publicationsList" class="resume-list">
+          <!-- populated by JS -->
         </div>
       </div>
     </div>
@@ -170,6 +149,40 @@
     </div>
   </section>
 
+  <section id="resume-download" class="section container">
+    <div class="card card--section resume-block-card resume-dl-card">
+      <div class="resume-dl-panel">
+        <div class="resume-dl-visual" aria-hidden="true">
+          <div class="resume-dl-orbit"></div>
+          <div class="resume-dl-docstack">
+            <div class="resume-dl-doc resume-dl-doc--shadow"></div>
+            <div class="resume-dl-doc resume-dl-doc--main">
+              <span class="resume-dl-doc__fold"></span>
+              <div class="resume-dl-doc__lines">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <span class="resume-dl-doc__chip">PDF</span>
+            </div>
+          </div>
+        </div>
+        <div class="resume-dl-copy">
+          <h3 id="resumeDownloadTitle" class="resume-dl-title"></h3>
+          <p id="resumeDesc" class="resume-dl-desc"></p>
+          <a id="resumeDownloadBtn" class="resume-dl-btn" href="assets/Ali_Zahedi_Mobini_CV.pdf" download>
+            <span class="resume-dl-btn__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 3v10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M7 11l5 5 5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M5 21h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="resume-dl-btn__text" id="resumeDownloadBtnLabel">Download Resume (PDF)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="contact" class="section container">
     <div class="card card--section">
       <header class="section-head">
@@ -186,7 +199,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Ali Zhedi. All rights reserved.</p>
+    <p>© <span id="year"></span> Ali Zahedi Mobini. All rights reserved.</p>
   </div>
 </footer>
 

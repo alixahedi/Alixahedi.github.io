@@ -1,24 +1,17 @@
 {
-  "title": "Smart AC Remote",
-  "meta": "2022 · IoT · Smart Home",
+  "title": "Smart Air Conditioner Remote Control",
+  "meta": "2023 · IoT · Smart Home",
   "details": {
-    "description": "Smart air conditioner controller with remote control and scheduling capabilities for home automation systems.",
-    "technologies": ["IoT", "Smart Home", "Remote Control", "C++"],
+    "description": "Wi-Fi-connected embedded controller for conventional air conditioners. Combines network-based commands with infrared device control, enabling remote operation and integration of air conditioning units into a smart home automation system.",
+    "technologies": ["Wi-Fi", "Infrared (IR)", "IoT", "Embedded Firmware", "C/C++"],
     "features": [
-      "Remote temperature control",
-      "Scheduling and automation",
-      "Energy monitoring",
-      "Mobile app integration",
-      "Voice control support"
+      "Wi-Fi-connected embedded controller",
+      "Network-based remote commands",
+      "Infrared control of conventional AC units",
+      "Smart home automation integration",
+      "Remote operation without replacing the AC unit"
     ],
-    "year": "2022",
+    "year": "2023",
     "category": "Smart Home"
   }
 }
-
-
-
-
-
-
-

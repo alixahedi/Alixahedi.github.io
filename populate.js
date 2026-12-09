@@ -34,7 +34,7 @@ window.renderResumeSections = function renderResumeSections() {
   const resume = window.siteData && window.siteData.resume;
   if (!resume) return;
 
-  const url = resume.pdfUrl || 'assets/Resume.pdf';
+  const url = resume.pdfUrl || 'assets/Ali_Zahedi_Mobini_CV.pdf';
   const dl = document.getElementById('resumeDownloadBtn');
   if (dl) dl.setAttribute('href', url);
 
@@ -69,6 +69,23 @@ window.renderResumeSections = function renderResumeSections() {
         ${item.summary ? `<div class="resume-item-sub">${item.summary}</div>` : ''}
       `;
       expWrap.appendChild(el);
+    });
+  }
+
+  const pubWrap = document.getElementById('publicationsList');
+  if (pubWrap) {
+    pubWrap.innerHTML = '';
+    (resume.publications || []).forEach(item => {
+      const el = document.createElement('div');
+      el.className = 'resume-item';
+      el.innerHTML = `
+        <div class="resume-item-head">
+          <div class="resume-item-title">${item.title || ''}</div>
+          <div class="resume-item-date">${item.date || ''}</div>
+        </div>
+        ${item.status ? `<div class="resume-item-sub">${item.status}</div>` : ''}
+      `;
+      pubWrap.appendChild(el);
     });
   }
 };
@@ -316,6 +333,7 @@ window.updateLanguage = function updateLanguage() {
   setText('resumeDesc', lang.resumeDesc);
   setText('educationTitle', lang.educationTitle);
   setText('experienceTitle', lang.experienceTitle);
+  setText('publicationsTitle', lang.publicationsTitle);
   setText('resumeDownloadTitle', lang.resumeDownloadTitle);
 
   const resumeDownloadBtnLabel = document.getElementById('resumeDownloadBtnLabel');
